@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Data Files (Privacy)
+*.csv
+*.xlsx
+*.xls
+
+# Temp files
+*.tmp
