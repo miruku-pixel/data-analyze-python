@@ -81,22 +81,7 @@ if uploaded_file is not None:
         )
         st.plotly_chart(fig_line, use_container_width=True)
         
-        # --- NEW: Report Generation ---
-        st.markdown("---")
-        st.header("📄 Download Report")
-        
-        if st.button("Generate PDF Report"):
-            with st.spinner("Generating PDF..."):
-                pdf_bytes = utils.generate_pdf_report(df, metrics)
-                
-                st.download_button(
-                    label="⬇️ Download PDF",
-                    data=pdf_bytes,
-                    file_name="financial_report.pdf",
-                    mime="application/pdf"
-                )
 
-        
     except Exception as e:
         st.error(f"Error: {e}")
 else:
